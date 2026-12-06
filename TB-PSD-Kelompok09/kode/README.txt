@@ -15,7 +15,7 @@ Tugas Besar Proyek Pemrograman dan Struktur Data (C++17)
 ## Kompilasi
 
 Seluruh perintah dijalankan di folder `kode/`. Kompilator: GCC/MinGW (g++ >= 9) dengan C++17.
-Program dikompilasi TANPA error dan TANPA warning, bahkan dengan -Wall -Wextra -pedantic.
+Program dikompilasi tanpa error dan tanpa warning dengan -Wall -Wextra -pedantic.
 
 Dengan make:
 
@@ -25,7 +25,7 @@ make asan       # membangun versi AddressSanitizer: ./sipus_asan dan ./uji_asan
 make clean
 ```
 
-Tanpa make (mis. Windows + MinGW):
+Tanpa make (Windows + MinGW):
 
 ```
 g++ -std=c++17 -Wall util.cpp tanggal.cpp buku.cpp anggota.cpp transaksi.cpp laporan.cpp berkas.cpp antarmuka.cpp main.cpp -o sipus
@@ -49,17 +49,17 @@ Kode ditulis BK-xxx / AG-xxx (huruf kecil otomatis diubah menjadi kapital). Tang
 
 ## Menu Program
 
-| Menu | Fungsi                                | Kebutuhan |
-| ---- | ------------------------------------- | --------- |
-| 1    | Kelola Buku (tambah/ubah/hapus/tampil) | F1        |
-| 2    | Kelola Anggota (tambah/ubah/tampil)    | F2        |
+| Menu | Fungsi                                             |      Kebutuhan      |
+| ---- | -------------------------------------------------- | ------------------- |
+| 1    | Kelola Buku (tambah/ubah/hapus/tampil)             | F1                  |
+| 2    | Kelola Anggota (tambah/ubah/tampil)                | F2                  |
 | 3    | Daftar & Urutkan Buku (kode/judul/jumlah dipinjam) | F1, F6 + merge sort |
-| 4    | Pinjam Buku                            | F3        |
-| 5    | Kembalikan Buku (hitung denda)         | F4        |
-| 6    | Cari Buku (potongan judul / kode)      | F5        |
-| 7    | Laporan Bulanan (rekap kategori x bulan) | F7      |
-| 8    | Denda & Riwayat Anggota                | F8        |
-| 9    | Penyimpanan Data (simpan/muat/data contoh) | Fitur tambahan (a) |
+| 4    | Pinjam Buku                                        | F3                  |
+| 5    | Kembalikan Buku (hitung denda)                     | F4                  |
+| 6    | Cari Buku (potongan judul / kode)                  | F5                  |
+| 7    | Laporan Bulanan (rekap kategori x bulan)           | F7                  |
+| 8    | Denda & Riwayat Anggota                            | F8                  |
+| 9    | Penyimpanan Data (simpan/muat/data contoh)         | Fitur tambahan (a)  |
 
 
 ## Pemenuhan Ketentuan Teknis
